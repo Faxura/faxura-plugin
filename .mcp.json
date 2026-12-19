@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "faxura": {
+      "type": "http",
+      "url": "https://mcp.faxura.com/mcp"
+    }
+  }
+}

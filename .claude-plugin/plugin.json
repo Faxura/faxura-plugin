@@ -1,0 +1,13 @@
+{
+  "name": "faxura",
+  "displayName": "Faxura",
+  "version": "1.0.0",
+  "description": "Ready-made workflows for the Faxura connector: period takings, invoicing completed jobs, who owes you money and menu margins.",
+  "author": {
+    "name": "Faxura",
+    "url": "https://faxura.com"
+  },
+  "homepage": "https://faxura.com/connectors",
+  "license": "MIT",
+  "privacyPolicyUrl": "https://faxura.com/privacy-policy"
+}
