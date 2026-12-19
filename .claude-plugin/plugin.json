@@ -9,5 +9,19 @@
   },
   "homepage": "https://faxura.com/connectors",
   "license": "MIT",
-  "privacyPolicyUrl": "https://faxura.com/privacy-policy"
+  "privacyPolicyUrl": "https://faxura.com/privacy-policy",
+  "keywords": [
+    "restaurant",
+    "point of sale",
+    "e-invoicing",
+    "italy",
+    "takings",
+    "menu",
+    "field service",
+    "bookings"
+  ],
+  "repository": "https://github.com/Faxura/faxura-plugin",
+  "documentationUrl": "https://faxura.com/connectors",
+  "supportUrl": "https://faxura.com/contatti",
+  "termsOfServiceUrl": "https://faxura.com/terms-of-service"
 }
