@@ -1,8 +1,9 @@
 {
   "name": "faxura",
   "displayName": "Faxura",
-  "version": "1.0.0",
-  "description": "Ready-made workflows for the Faxura connector: period takings, invoicing completed jobs, who owes you money and menu margins.",
+  "version": "1.0.1",
+  "icon": "./.claude-plugin/icon.png",
+  "description": "Ready-made workflows for the Faxura connector: period takings, invoicing completed jobs, who owes you money and menu margins. Where you allow changes, the connector can also send emails, delete records and approve staff requests in your name.",
   "author": {
     "name": "Faxura",
     "url": "https://faxura.com"
